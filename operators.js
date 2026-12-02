@@ -10,6 +10,7 @@ let remainder = a % b; // modulus
 
 // assignment operators
 let c = 10;
+
 c += 5; // addition assignment
 c -= 5; // subtraction assignment
 c *= 5; // multiplication assignment
@@ -24,9 +25,10 @@ d--; // decrement
 let x = 10;
 let y = 5;
 
+let doubleEqual = x == y; // equal
 let isEqual = x === y; // equal
-let isNotEqual = x !== y; // not equal
-let isGreater = x > y; // greater than
+let isNotEqual = x !== y; // not equal 
+let isGreater = x > y; // greater than 
 let isLess = x < y; // less than
 let isGreaterOrEqual = x >= y; // greater than or equal
 let isLessOrEqual = x <= y; // less than or equal
