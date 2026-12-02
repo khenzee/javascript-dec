@@ -1,3 +1,4 @@
+// QUESTION 1: Insurance Eligibility Checker
 let age = 22;
 let hasLicense = false;
 let hasExperience = true;
@@ -13,7 +14,7 @@ if (age >= 25 && hasLicense) {
 }
 
 
-
+//OUESTION 2: Weather and Temperature Analysis
 let temperature = 35;
 let isRaining = true;
 let humidity = 60;
@@ -32,7 +33,7 @@ if (temperature > 35 && !isRaining) {
 
 
 
-
+//QUESTION 3: Employee Salary and Performance Evaluation System
 const employee = {
   name: "Daniel",
   department: "Engineering",
@@ -84,7 +85,7 @@ if (newSalary > 300000) {
 }
 
 
-
+//QUESTION 4: Online Shopping Discount System
 /*
 Online Shopping Discount System
 An online store wants to automate how discounts are awarded to customers based on their purchase amount and membership status.
@@ -102,6 +103,10 @@ Task:
 5. Print the customer's name, discount percentage, discount amount, and final payment amount to the terminal.
 */
 
+
+
+
+//QUESTION 5: Student Grade Evaluation System
 /*
 Employee Salary and Performance Evaluation System
 A company wants to build a simple employee evaluation system using JavaScript. Each employee has a name, department, monthly salary, years of experience, and performance rating.
