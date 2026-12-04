@@ -13,16 +13,26 @@ else {
 }
 
 
-// what will this complex if statement console.log?
+// switch statement
 
-let score = 85;
+let day = "friday";
 
-if (score >= 90) { 
-    console.log("You got an A!");
-}
-else if (score >= 80) {
-    console.log("You got a B!");
-}
-else {
-    console.log("You got a C!");
+switch (day) {
+    case "Monday":
+        console.log("Today is Monday.");
+        break;
+    case "Tuesday":
+        console.log("Today is Tuesday.");
+        break;
+    case "Wednesday":
+        console.log("Today is Wednesday.");
+        break;
+    case "Thursday":
+        console.log("Today is Thursday.");
+        break;
+    case "Friday":
+        console.log("Today is Friday.");
+        break;
+    default:
+        console.log("It's the weekend!");
 }
