@@ -357,3 +357,339 @@ For every assignment:
 - Test your solution with different scenarios.
 
 **Remember:** The goal is to develop the problem-solving skills required to build real backend applications. You are not just writing JavaScript exercises; you are implementing the logic behind actual software systems.
+
+
+# Additional JavaScript Backend Logic Assignments
+
+**Level:** Intermediate  
+**Focus:** Functions, Arrays, Objects, Array Methods, String Methods, Destructuring, Loops, and Conditional Statements.
+
+## Assignment 7: Customer Management System
+
+### Scenario
+
+You are building a customer management system for an e-commerce application. The application stores customer information and needs to process, search, and organize customer records.
+
+You are provided with the following customer data:
+
+```javascript
+const customers = [
+  {
+    id: 1,
+    fullName: "John Doe",
+    email: "JOHN@GMAIL.COM",
+    city: "Lagos",
+    isActive: true,
+    totalSpent: 250000
+  },
+  {
+    id: 2,
+    fullName: "Mary Johnson",
+    email: "mary@gmail.com",
+    city: "Abuja",
+    isActive: false,
+    totalSpent: 150000
+  },
+  {
+    id: 3,
+    fullName: "Peter Williams",
+    email: "peter@yahoo.com",
+    city: "Lagos",
+    isActive: true,
+    totalSpent: 450000
+  },
+  {
+    id: 4,
+    fullName: "Sarah James",
+    email: "SARAH@GMAIL.COM",
+    city: "Port Harcourt",
+    isActive: true,
+    totalSpent: 80000
+  },
+  {
+    id: 5,
+    fullName: "David Brown",
+    email: "david@gmail.com",
+    city: "Abuja",
+    isActive: false,
+    totalSpent: 300000
+  }
+];
+```
+
+### Requirements
+
+Create the following functions:
+
+**1. `getActiveCustomers(customers)`**
+
+- Return only customers whose accounts are active.
+- Use an appropriate array method.
+
+**2. `findCustomerByEmail(customers, email)`**
+
+- Accept a customer's email address.
+- Find and return the customer with that email.
+- Ensure the email comparison is case-insensitive.
+- Return an appropriate message if the customer does not exist.
+
+**3. `getCustomersByCity(customers, city)`**
+
+- Return all customers belonging to a particular city.
+- The city comparison should be case-insensitive.
+
+**4. `getCustomerNames(customers)`**
+
+- Return an array containing only the full names of all customers.
+- Use destructuring where appropriate.
+
+**5. `calculateTotalCustomerSpending(customers)`**
+
+- Calculate and return the combined amount spent by all customers.
+
+**6. `getTopSpendingCustomers(customers)`**
+
+- Return customers whose total spending is at least ₦200,000.
+
+### Additional Challenge
+
+Create a function called `generateCustomerReport(customers)` that returns a report containing:
+
+- Total number of customers.
+- Number of active customers.
+- Number of inactive customers.
+- Total customer spending.
+- Number of customers from Lagos.
+
+---
+
+## Assignment 8: Order Processing and Management System
+
+### Scenario
+
+You are building the order management logic for an online shopping application.
+
+Whenever customers place orders, the backend needs to calculate order totals, validate order information, and track the status of each order.
+
+You are provided with the following order records:
+
+```javascript
+const orders = [
+  {
+    id: 101,
+    customerName: "John Doe",
+    customerEmail: "john@gmail.com",
+    status: "delivered",
+    items: [
+      { name: "Laptop", price: 450000, quantity: 1 },
+      { name: "Mouse", price: 12000, quantity: 2 }
+    ]
+  },
+  {
+    id: 102,
+    customerName: "Mary Johnson",
+    customerEmail: "mary@gmail.com",
+    status: "pending",
+    items: [
+      { name: "Keyboard", price: 25000, quantity: 1 },
+      { name: "Monitor", price: 180000, quantity: 1 }
+    ]
+  },
+  {
+    id: 103,
+    customerName: "Peter Williams",
+    customerEmail: "peter@yahoo.com",
+    status: "cancelled",
+    items: [
+      { name: "Phone", price: 300000, quantity: 1 }
+    ]
+  },
+  {
+    id: 104,
+    customerName: "Sarah James",
+    customerEmail: "sarah@gmail.com",
+    status: "processing",
+    items: [
+      { name: "Tablet", price: 200000, quantity: 2 }
+    ]
+  }
+];
+```
+
+### Requirements
+
+Create the following functions:
+
+**1. `getOrdersByStatus(orders, status)`**
+
+- Return all orders with a particular status.
+- The status comparison should be case-insensitive.
+
+**2. `findOrderById(orders, orderId)`**
+
+- Find an order using its ID.
+- Return the order if found.
+- Return an appropriate message if it does not exist.
+
+**3. `calculateOrderTotal(order)`**
+
+- Accept a single order object.
+- Calculate the total cost of all items in that order.
+- Consider both price and quantity.
+
+**4. `getCustomerOrders(orders, email)`**
+
+- Return all orders belonging to a particular customer.
+- Email comparison should be case-insensitive.
+
+**5. `getAllOrderedProducts(orders)`**
+
+- Return a list containing the names of all products appearing in all orders.
+
+**6. `calculateTotalRevenue(orders)`**
+
+- Calculate the total revenue from successfully delivered orders only.
+
+**7. `getOrderSummary(orders)`**
+
+- Return the total number of orders.
+- Return the number of pending orders.
+- Return the number of processing orders.
+- Return the number of delivered orders.
+- Return the number of cancelled orders.
+
+### Additional Challenge
+
+Create a function called `generateInvoice(order)` that generates an invoice containing:
+
+- Order ID.
+- Customer name.
+- Customer email.
+- List of purchased products.
+- Quantity of each product.
+- Total cost of each product.
+- Grand total.
+
+Use destructuring when accessing object properties.
+
+---
+
+## Assignment 9: API Request Validation System
+
+### Scenario
+
+You are building the backend validation logic for an application that receives user information through API requests.
+
+Before accepting a request, the backend must inspect the submitted data and ensure that it meets the application's requirements.
+
+You are provided with the following request data:
+
+```javascript
+const requests = [
+  {
+    id: 1,
+    method: "POST",
+    endpoint: "/api/users",
+    body: {
+      fullName: "John Doe",
+      email: "john@gmail.com",
+      age: 25
+    }
+  },
+  {
+    id: 2,
+    method: "POST",
+    endpoint: "/api/users",
+    body: {
+      fullName: "Mary Johnson",
+      email: "mary@gmail.com",
+      age: 16
+    }
+  },
+  {
+    id: 3,
+    method: "POST",
+    endpoint: "/api/users",
+    body: {
+      fullName: "",
+      email: "peter@gmail.com",
+      age: 30
+    }
+  },
+  {
+    id: 4,
+    method: "GET",
+    endpoint: "/api/products",
+    body: null
+  },
+  {
+    id: 5,
+    method: "POST",
+    endpoint: "/api/users",
+    body: {
+      fullName: "Sarah James",
+      email: "invalid-email",
+      age: 22
+    }
+  }
+];
+```
+
+### Requirements
+
+Create the following functions:
+
+**1. `validateEmail(email)`**
+
+- Check whether an email contains the `@` symbol.
+- Check whether it contains a domain extension such as `.com`.
+- Return `true` if the email passes the checks and `false` otherwise.
+
+**2. `validateUserData(user)`**
+
+- Check whether the full name is provided.
+- Check whether the email is valid using `validateEmail()`.
+- Check whether the user is at least 18 years old.
+- Return an appropriate validation response.
+
+**3. `validateRequest(request)`**
+
+- Check whether the request method is supported.
+- For this assignment, only accept `GET` and `POST`.
+- Check whether the endpoint is provided.
+- If the method is `POST` and the endpoint is `/api/users`, validate the request body using `validateUserData()`.
+- A `GET` request does not require a request body.
+- Return an appropriate response indicating whether the request is valid.
+
+**4. `processRequests(requests)`**
+
+- Loop through all the requests.
+- Validate each request.
+- Generate a response for every request.
+- Each response should contain the request ID, validation status, and an appropriate message.
+
+### Additional Challenge
+
+Extend the validation system to support the following:
+
+- `PUT` requests for updating existing users.
+- `DELETE` requests for deleting users.
+- Reject requests with unsupported HTTP methods.
+- Generate a summary containing the total number of requests, successful requests, and failed requests.
+
+---
+
+# Submission Requirements
+
+For each assignment:
+
+1. Write all required functions.
+2. Test each function with different inputs.
+3. Handle invalid inputs appropriately.
+4. Use array and string methods where necessary.
+5. Use destructuring when accessing object properties.
+6. Avoid writing all your logic inside one function. Break your solution into smaller, reusable functions.
+
+**Important:** Do not hardcode the expected results. Your functions should work with different arrays, objects, and arguments, not just the sample data provided.
+
+The goal is to demonstrate that you can write reusable JavaScript functions that process and validate application data, just like backend systems do.
